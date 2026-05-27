@@ -23,11 +23,8 @@ A complete enemy AI system for horror games in Unity, featuring:
 ---
 
 ## Preview
-
-<video width="100%" controls>
-  <source src="https://gbxstudios.com/assets/enemyai/video.mp4" type="video/mp4">
-  Your browser does not support the video tag.
-</video>
+ 
+[![▶ Watch Preview](https://gbxstudios.com/assets/enemyai/preview.png)](https://gbxstudios.com/assets/enemyai/video.mp4)
 
 ---
 
