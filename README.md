@@ -23,8 +23,8 @@ A complete enemy AI system for horror games in Unity, featuring:
 ---
 
 ## Preview
-
-![AZE Horror Enemy AI Preview](https://gbxstudios.com/assets/enemyai/preview.gif)
+ 
+[![▶ Watch Preview](https://gbxstudios.com/assets/enemyai/Enemy.png)](https://gbxstudios.com/assets/enemyai/video.mp4)
 
 ---
 
