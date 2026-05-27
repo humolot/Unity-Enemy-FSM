@@ -24,7 +24,7 @@ A complete enemy AI system for horror games in Unity, featuring:
 
 ## Preview
  
-[![▶ Watch Preview](https://gbxstudios.com/assets/enemyai/Enemy.png)](https://gbxstudios.com/assets/enemyai/video.mp4)
+[![▶ Watch Preview](https://gbxstudios.com/assets/enemyai/preview.png)](https://gbxstudios.com/assets/enemyai/video.mp4)
 
 ---
 
